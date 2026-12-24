@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SHOP.CO | New Arrivals</title>
+<link rel="stylesheet" href="style.css">
+<aside>Sign up and get 20% off to your first order. <button onclick="signup()">Sign Up Now</button><button aria-label="Dismiss" onclick="this.parentNode.remove()"><img src="assets/imgFrame.svg" width="20" alt=""></button></aside>
+<header class="wrap">
+<button class="mobile" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button>
+<strong>SHOP.CO</strong>
+<nav><button onclick="showAll()">Shop <img width="16" src="assets/imgFrame1.svg" alt=""></button><button onclick="list('',true)">On Sale</button><button onclick="list()">New Arrivals</button><a href="#brands">Brands</a></nav>
+<label><img src="assets/imgFrame2.svg" width="24" alt=""><input type="search" placeholder="Search for products..." oninput="list(this.value,false,false)"></label>
+<button class="mobile" aria-label="Search" onclick="document.querySelector('label').classList.toggle('open');document.querySelector('input').focus()">⚲</button>
+<button onclick="bag()" aria-label="Cart"><img src="assets/imgFrame3.svg" width="24" alt=""><sup></sup></button>
+<button onclick="signup()" aria-label="Profile"><img src="assets/imgFrame4.svg" width="24" alt=""></button></header>
+<main><section><div class="wrap hero">
+<h1>FIND CLOTHES<br>THAT MATCHES<br>YOUR STYLE</h1>
+<p>Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.</p>
+<button class="black" onclick="showAll()">Shop Now</button>
+<div class="stats"><div><b>200+</b>International Brands</div><div><b>2,000+</b>High-Quality Products</div><div><b>30,000+</b>Happy Customers</div></div>
+<div class="photo"><img src="assets/imgVector.svg" alt=""><img src="assets/imgVector1.svg" alt=""></div></div></section>
+<div id="brands"><div class="wrap"><img src="assets/imgGroup.svg" alt="Versace"><img src="assets/imgZaraLogo11.svg" alt="Zara"><img src="assets/imgGucciLogo11.svg" alt="Gucci"><img src="assets/imgGroup1.svg" alt="Prada"><img src="assets/imgGroup2.svg" alt="Calvin Klein"></div></div>
+<article class="wrap"><h2>NEW ARRIVALS</h2><div id="items"></div><button id="more" onclick="showAll()">View All</button></article></main>
+<dialog><button aria-label="Close" onclick="this.parentNode.close()">×</button><div id="body"></div></dialog>
+<script src="shop.js"></script></html>
